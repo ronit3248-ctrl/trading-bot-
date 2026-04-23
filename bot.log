@@ -1,0 +1,8 @@
+2026-04-23 11:00:32,245 - ERROR - API Secret required for private endpoints
+2026-04-23 11:00:34,212 - ERROR - API Secret required for private endpoints
+2026-04-23 11:09:41,104 - ERROR - API Secret required for private endpoints
+2026-04-23 11:13:18,396 - ERROR - API Secret required for private endpoints
+2026-04-23 11:16:45,761 - ERROR - APIError(code=-1021): Timestamp for this request is outside of the recvWindow.
+2026-04-23 11:20:45,733 - INFO - {'orderId': 13064204704, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJa0c4f44f32117d438ddb2b', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776923445582}
+2026-04-23 11:21:49,526 - ERROR - APIError(code=-4024): Limit price can't be lower than 74091.99.
+2026-04-23 11:22:44,207 - INFO - {'orderId': 13064210804, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJcba598102e38b34a9d2caf', 'price': '75000.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776923564045}
